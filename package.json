@@ -20,6 +20,6 @@
     "mongoose": "^8.9.3",
     "nodemailer": "^6.9.16",
     "stripe": "^17.5.0",
-    "vercel": "^39.3.0"
+    "vercel": "^69.4.0"
   }
 }
